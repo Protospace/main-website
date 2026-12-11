@@ -4,19 +4,19 @@
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width,initial-scale=1" />
-	<link rel="icon" href="/assets/favicon.png" type="image/png" />
-	<meta name="description" content="Protospace is Calgary’s non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
+	<link rel="icon" href="assets/favicon.png" type="image/png" />
+	<meta name="description" content="Protospace is Calgary's non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
 	<link rel="canonical" href="https://protospace.ca/" />
-	<meta property="og:title" content="We make space so you can make things – Protospace" />
-	<meta property="og:description" content="Protospace is Calgary’s non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
+	<meta property="og:title" content="Protospace" />
+	<meta property="og:description" content="Protospace is Calgary's non-profit makerspace with community workshops, tools, classes, and 24/7 membership access for makers of all skill levels." />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://protospace.ca/" />
 	<meta property="og:image" content="https://protospace.ca/assets/FrontProto-1024x455.jpg" />
 	<meta property="og:site_name" content="Protospace" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<title>We make space so you can make things – Protospace</title>
-	<link rel="preload" href="/styles.css" as="style" />
-	<link rel="stylesheet" href="/styles.css" />
+	<title>Protospace</title>
+	<link rel="preload" href="styles.css" as="style" />
+	<link rel="stylesheet" href="styles.css" />
 		<script type="application/ld+json">
 {
 	"@context": "https://schema.org",
@@ -66,15 +66,29 @@
 <body>
 	<header>
 		<div class="nav-wrap">
-			<a class="brand" href="/"><img width="360" height="70" src="/assets/logo-white.svg" alt="Protospace" /></a>
+			<a class="brand" href="/"><img width="360" height="70" src="assets/logo.png" alt="Protospace" /></a>
 			<nav class="nav">
 				<a href="/the-space/">Spaces</a>
 				<a href="/tools/">Tools</a>
 				<a href="/join-us/">Membership</a>
 				<a href="/contact/">Contact</a>
-				<a href="https://my.protospace.ca" class="external">Portal</a>
-				<a href="https://wiki.protospace.ca" class="external">Wiki</a>
+				<a href="https://my.protospace.ca" class="external" style="color: white;">Portal</a>
+				<a href="https://forum.protospace.ca" class="external" style="color: white;">Forum</a>
+				<a href="https://wiki.protospace.ca" class="external" style="color: white;">Wiki</a>
 			</nav>
+			<!-- taken from https://www.freecodecamp.org/news/how-to-build-a-dark-mode-toggle-without-javascript/ -->
+			<div class="theme-toggle">
+				<input type="radio" id="mode_dark" name="mode" value="dark" style="display: none">
+				<label for="mode_dark" aria-label="Switch to dark mode">
+				🌙
+				</label>
+				<!-- <text> to keep it in-line -->
+				<text style="color:white;">/<text>
+				<input type="radio" id="mode_light" name="mode" value="light" style="display: none">
+				<label for="mode_light" aria-label="Switch to light mode">
+				☀️
+				</label>
+			</div>
 		</div>
 	</header>
 	<div class="content">
@@ -82,62 +96,55 @@
 			<main>
 				<div class="entry">
 					<div class="entry home-intro">
-						<h1>Calgary's Original Makerspace</h1>
-						<p>
-							Protospace is Calgary’s non-profit makerspace. We have a community
-							<a href="/wood-shop/">wood shop</a>,
-							<a href="/metal-shop/">metal shop</a>,
-							<a href="/sewing-room/">sewing room</a>,
-							<a href="/3d-printers/">3D printers</a>,
-							<a href="/laser-cutters/">laser cutters</a>, and
-							<a href="/electronics-lab/">electronics lab</a>, plus
-							<a href="/the-space/">much more</a>. We offer classes on equipment you are unfamiliar with,
-							and all skill levels are welcome. Membership is $55 / month for 24/7 access.
-						</p>
+						<h1>Welcome to Protospace</h1>
+						<p class="hr-line"></p>
+						<h2>We make space so you can make things</h2>
+						<p>Protospace is Calgary's non-profit makerspace. We offer classes on equipment you are unfamiliar with, and all skill levels are welcome. Membership is $55/month for 24/7 access.</p>
+						<!-- TODO relocate to sidebar as standalone option -->
 						<div class="home-gallery">
 							<picture>
-								<source type="image/webp" srcset="/assets/home-painting-miniatures-400.webp 400w, /assets/home-painting-miniatures-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
-								<img width="800" height="600" src="/assets/home-painting-miniatures-800.jpg" srcset="/assets/home-painting-miniatures-400.jpg 400w, /assets/home-painting-miniatures-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member painting a project at a Protospace work table" fetchpriority="high" loading="eager" decoding="async" />
+								<source type="image/webp" srcset="assets/home-painting-miniatures-400.webp 400w, assets/home-painting-miniatures-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
+								<img width="800" height="600" src="assets/home-painting-miniatures-800.jpg" srcset="assets/home-painting-miniatures-400.jpg 400w, assets/home-painting-miniatures-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member painting a project at a Protospace work table" fetchpriority="high" loading="eager" decoding="async" />
 							</picture>
 							<picture>
-								<source type="image/webp" srcset="/assets/home-building-wooden-project-400.webp 400w, /assets/home-building-wooden-project-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
-								<img width="800" height="630" src="/assets/home-building-wooden-project-800.jpg" srcset="/assets/home-building-wooden-project-400.jpg 400w, /assets/home-building-wooden-project-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member working on a wooden project with power tools" loading="eager" decoding="async" />
+								<source type="image/webp" srcset="assets/home-building-wooden-project-400.webp 400w, assets/home-building-wooden-project-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
+								<img width="800" height="630" src="assets/home-building-wooden-project-800.jpg" srcset="assets/home-building-wooden-project-400.jpg 400w, assets/home-building-wooden-project-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member working on a wooden project with power tools" loading="eager" decoding="async" />
 							</picture>
 							<picture>
-								<source type="image/webp" srcset="/assets/home-using-embroidery-machine-400.webp 400w, /assets/home-using-embroidery-machine-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
-								<img width="800" height="600" src="/assets/home-using-embroidery-machine-800.jpg" srcset="/assets/home-using-embroidery-machine-400.jpg 400w, /assets/home-using-embroidery-machine-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member using an industrial embroidery machine" loading="eager" decoding="async" />
+								<source type="image/webp" srcset="assets/home-using-embroidery-machine-400.webp 400w, assets/home-using-embroidery-machine-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
+								<img width="800" height="600" src="assets/home-using-embroidery-machine-800.jpg" srcset="assets/home-using-embroidery-machine-400.jpg 400w, assets/home-using-embroidery-machine-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member using an industrial embroidery machine" loading="eager" decoding="async" />
 							</picture>
 							<picture>
-								<source type="image/webp" srcset="/assets/home-grinding-metal-400.webp 400w, /assets/home-grinding-metal-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
-								<img width="800" height="600" src="/assets/home-grinding-metal-800.jpg" srcset="/assets/home-grinding-metal-400.jpg 400w, /assets/home-grinding-metal-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member grinding metal in the metal shop" loading="eager" decoding="async" />
+								<source type="image/webp" srcset="assets/home-grinding-metal-400.webp 400w, assets/home-grinding-metal-800.webp 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" />
+								<img width="800" height="600" src="assets/home-grinding-metal-800.jpg" srcset="assets/home-grinding-metal-400.jpg 400w, assets/home-grinding-metal-800.jpg 800w" sizes="(max-width: 760px) calc((100vw - 40px) / 2), 375px" alt="Member grinding metal in the metal shop" loading="eager" decoding="async" />
 							</picture>
 						</div>
 						<p>
-							We are a quirky, fun community where artists, makers and geeks come together to share our
-							knowledge, equipment and ideas. We have no owners, shareholders, employees, or staff.
-							Everything we do is driven by our members volunteering.
+							We are a community of artists, geeks and ordinary people who love to make things.
+							We come together to share our knowledge, equipment and ideas. Protospace is a collective:
+							we have no owners, shareholders, employees, or staff. Everything that makes Protospace what
+							it is and what it continues to be was created and is driven by our own members.
 						</p>
 						<p>
 							We are more than just our machines. We are a place to meet new friends, to hang out, to
 							learn new skills, discuss common interests and network. We always welcome new members,
 							everyone from beginners to experts and everything in between.
 						</p>
-						<p><a href="/join-us/">Come build something with us today!</a></p>
-						<div class="thoughts">
-							<img width="75" height="75" src="/assets/gear.svg" alt="Ideas and making" loading="lazy" decoding="async" />
+						<div class="center-button">
+							<a href="/join-us/" class="join-button"><span>Become a member</span></a>
 						</div>
 					</div>
 				</div>
-			</main>
-			<aside class="sidebar">
+				<br/>
+				<aside class="sidebar">
 				<section>
-					<h2>2026 Schedule:</h2>
-					<p class="green">
-						Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!
-					</p>
-					<p>
-						<a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the Protospace mini tour video</a>
-					</p>
+					<h2 style="text-align: left;">Location, Hours and More </h2>
+					<p class="green">Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!</p>
+					
+					<p><a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the really really old Protospace mini tour video</a></p>
+					
+					<p>Q: Can you do _____ for me? A: We are not a business, but other members may take your request on as a commission.</p>
+					<p>Q: Can I just drop in and use ____ tool? A: We do not offer drop-in rates. Our community requires you to be a member to use our tools, with some tools requiring training before use. See <a href="/join-us/index.html">becoming a member.</a></p>
 				</section>
 				<section>
 					<p>1530 27th Avenue NE<br />Bay 108<br />Calgary, Alberta, Canada<br />T2E 7S6</p>
@@ -150,6 +157,7 @@
 					></iframe>
 				</section>
 			</aside>
+			</main>
 		</div>
 	</div>
 	<footer>
@@ -159,7 +167,7 @@
 				<div><a href="https://github.com/Protospace" class="external">GitHub</a></div>
 				<div><a href="https://www.facebook.com/CalgaryProtospace/" class="external">Facebook</a></div>
 			</div>
-			<p>© PROTOSPACE 2026 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
+			<p>© PROTOSPACE 2027 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
 		</div>
 	</footer>
 </body>
