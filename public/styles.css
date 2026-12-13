@@ -30,7 +30,11 @@ a {
 	text-decoration-skip-ink: auto;
 }
 
-a.external {
+a.internal{
+	color: var(--dark-ink);
+}
+
+a.external, a.external-inverted{
 	background-image: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='UTF-8'%3F%3E%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath fill='%23fff' stroke='%23000' d='M1.5 4.518h5.982V10.5H1.5z'/%3E%3Cpath fill='%23000' d='M5.765 1H11v5.39L9.427 7.937l-1.31-1.31L5.393 9.35l-2.69-2.688 2.81-2.808L4.2 2.544z'/%3E%3Cpath fill='%23fff' d='m9.995 2.004.022 4.885L8.2 5.07 5.32 7.95 4.09 6.723l2.882-2.88-1.85-1.852z'/%3E%3C/svg%3E%0A");
 	display: inline-block;
 	background-position: center right;
@@ -38,6 +42,7 @@ a.external {
 	background-size: 12px 12px;
 	padding-right: 15px;
 }
+
 header {
 	background: var(--header);
 	border-bottom: 1px solid #a0a0a0;
@@ -473,6 +478,26 @@ footer p {
 	}
 }
 
+@media (prefers-color-scheme: light) {
+	body {
+		color: var(--light-ink);
+		background-color: var(--light-paper);
+	}
+	.join-button {
+		color: var(--light-paper);
+		background-color: var(--light-ink);
+	}
+	.hr-line {
+		border: 1px solid var(--light-ink);
+	}
+	a.external, a.internal {
+		color: var(--light-ink);
+	}
+	header {
+		border-bottom: 1px solid #5F5F5F;
+	}
+}
+
 html:has(#mode_light:checked) body {
  	color: var(--light-ink);
 	background-color: var(--light-paper);
@@ -484,13 +509,43 @@ html:has(#mode_light:checked) .join-button {
 }
 
 html:has(#mode_light:checked) .hr-line {
-	border: 1px solid var(--light-ink)
+	border: 1px solid var(--light-ink);
 }
 
 html:has(#mode_light:checked) a.external {
-	color: var(--light)
+	color: var(--light-ink);
+}
+
+html:has(#mode_light:checked) a.internal {
+	color: var(--light-ink);
+}
+
+html:has(#mode_dark:checked) header {
+	border-bottom: 1px solid #5F5F5F;
+}
+
+html:has(#mode_dark:checked) body {
+	color: var(--dark-ink);
+	background-color: var(--dark-paper);
+}
+
+html:has(#mode_dark:checked) .join-button {
+	color: var(--dark-paper);
+	background-color: var(--dark-ink);
+}
+
+html:has(#mode_dark:checked) .hr-line {
+	border-bottom: 1px solid var(--dark-ink);
+}
+
+html:has(#mode_dark:checked) a.external {
+	color: var(--dark-ink);
+}
+
+html:has(#mode_dark:checked) a.internal {
+	color: var(--dark-ink);
 }
 
 html:has(#mode_light:checked) header {
-	border: 1px solid #5F5F5F
+	border-bottom: 1px solid #a0a0a0;
 }
